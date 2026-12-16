@@ -269,7 +269,7 @@
 %Vl(AlbumHead,74,66,233,20,4)%Vf(vivid>85:bdbdbd)
 %s%LH(artist)
 %Vl(AlbumHead,74,86,233,20,4)%Vf(vivid>85:bdbdbd)
-%s%?if(%LH,=,show)<%LH(tracks) %Sx(episodes)|%?LH(year)<%LH(year) · >%LH(tracks) %?if(%LH,=,book)<%Sx(chapters)|%Sx(tracks)>%?LH(length)< · %LH(length)>>
+%s%?if(%LH,=,show)<%LH(tracks) %Sx(episodes)|%?if(%LH,=,book)<%?LH(year)<%LH(year) · >%LH(tracks) %Sx(chapters)%?LH(length)< · %LH(length)>|%LH(genre)>>
 #
 # A show's short header: the cover, then its name and episode count
 %Vl(ShowHead,12,47,44,44,-)

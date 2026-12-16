@@ -54,6 +54,12 @@ jobs:
         run: |
           ./build-hw.sh ipod6g
           test -s build-hw-ipod6g/rockbox.zip
+          # Validate the contents of the installable archive, not just the build directory.
+          unzip -p build-hw-ipod6g/rockbox.zip .rockbox/themes/scrim.cfg | grep -qx 'wps: scrim'
+          unzip -p build-hw-ipod6g/rockbox.zip .rockbox/themes/scrim.cfg | grep -qx 'sbs: scrim'
+          unzip -p build-hw-ipod6g/rockbox.zip .rockbox/default-config.cfg | grep -qx 'theme: scrim'
+          unzip -p build-hw-ipod6g/rockbox.zip .rockbox/wps/scrim.sbs | grep -Fq '%s%LH(genre)'
+          unzip -p build-hw-ipod6g/rockbox.zip .rockbox/wps/scrim.sbs | grep -Fq '%Lz'
           unzip -l build-hw-ipod6g/rockbox.zip | grep -E '\.rockbox/(rockbox\.ipod|themes/scrim/.*\.sbs)' | head -20
 
       - name: Upload iPod 6G firmware package

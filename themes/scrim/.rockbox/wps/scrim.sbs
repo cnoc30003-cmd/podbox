@@ -158,18 +158,22 @@
 #   short of it where there is: the switch and slider are inked to the edge of
 #   their cell, so the text stops 8px before it. Only one of each pair draws a
 #   given row, so neither clears the other's text
-%Vl(Rows,46,5,250,20,-)
+%Vl(Rows,46,5,205,20,-)
 %?La<|%?and(%if(%vg(shape),<,3),%if(%vg(chev),=,1))<%?Lc<%Vf(!ffffff)|%Vf(vivid>85:bdbdbd)>%s%?and(%if(%cs,=,1),%if(%LT,=,%Sx(Now Playing)))<%LT: %?it<%it|%fn>|%?or(%if(%Lk,=,5),%if(%LT,=,%Sx([Untagged])))<%trm(%LT,[])|%LT>>>>
-%Vl(Rows,46,5,219,20,-)
+%Vl(Rows,46,5,174,20,-)
 %?La<|%?and(%if(%vg(shape),<,3),%if(%vg(chev),!=,1))<%?Lc<%Vf(!ffffff)|%Vf(vivid>85:bdbdbd)>%s%?and(%if(%cs,=,1),%if(%LT,=,%Sx(Now Playing)))<%LT: %?it<%it|%fn>|%?or(%if(%Lk,=,5),%if(%LT,=,%Sx([Untagged])))<%trm(%LT,[])|%LT>>>>
-%Vl(Rows,56,5,240,20,-)
+%Vl(Rows,56,5,205,20,-)
 %?La<|%?and(%if(%vg(shape),>,3),%if(%vg(chev),=,1))<%?Lc<%Vf(!ffffff)|%Vf(vivid>85:bdbdbd)>%s%?if(%Lk,=,5)<%trm(%LT,[])|%LT>>>
-%Vl(Rows,56,5,209,20,-)
+%Vl(Rows,56,5,174,20,-)
 %?La<|%?and(%if(%vg(shape),>,3),%if(%vg(chev),!=,1))<%?Lc<%Vf(!ffffff)|%Vf(vivid>85:bdbdbd)>%s%?if(%Lk,=,5)<%trm(%LT,[])|%LT>>>
-%Vl(Rows,12,5,284,20,-)
+%Vl(Rows,12,5,239,20,-)
 %?La<|%?and(%if(%vg(shape),=,3),%if(%vg(chev),=,1))<%?Lc<%Vf(!ffffff)|%Vf(vivid>85:bdbdbd)>%s%?or(%if(%Lk,=,5),%if(%LT,=,%Sx([Untagged])))<%trm(%LT,[])|%LT>>>
-%Vl(Rows,12,5,253,20,-)
+%Vl(Rows,12,5,208,20,-)
 %?La<|%?and(%if(%vg(shape),=,3),%if(%vg(chev),!=,1))<%?Lc<%Vf(!ffffff)|%Vf(vivid>85:bdbdbd)>%s%?or(%if(%Lk,=,5),%if(%LT,=,%Sx([Untagged])))<%trm(%LT,[])|%LT>>>
+#
+# - Track length, at the right edge of library track rows
+%Vl(Rows,263,5,45,20,4)
+%?Lz<%?Lc<%Vf(!ffffff)|%Vf(vivid>85:bdbdbd)>%ar%Lz|>
 #
 # - Chevron, switch, slider or value icon. The slider's ten frames are
 #   empty only at the least of a range and full only at the greatest, with the
